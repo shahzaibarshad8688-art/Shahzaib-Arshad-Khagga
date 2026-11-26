@@ -1,16 +1,26 @@
-# Shahzaib Arshad Khagga — Portfolio
+# Shahzaib Arshad Khagga: Full-Stack Web Developer & AI Specialist
 
-Personal portfolio of Shahzaib Arshad Khagga, Software Engineer, Full-Stack Web Developer and AI Specialist.
+**Live portfolio: https://shahzaibarshad8688-art.github.io/Shahzaib-Arshad-Khagga/**
 
-**Live site:** https://shahzaibarshad8688-art.github.io/Shahzaib-Arshad-Khagga/
+Personal portfolio of **Shahzaib Arshad Khagga** (Shahzaib Khagga), a software engineer, full-stack web developer and AI specialist who builds modern websites, web applications and AI-powered tools.
 
-## What's inside
+## Services
+- Full-stack web development and custom websites
+- AI integration, automation, chatbots and prompt engineering
+- UI/UX and graphic design
+- SEO optimization
 
-- Skills: web development, AI, design, digital
-- Services: full-stack web apps, custom websites, AI integration & automation, prompt engineering, UI/UX & graphic design, SEO
-- Selected work: FeeFlow Pro, Admire Academy of Science, Remove BG (ClearCut), LinkedIn Viral Studio, CVPilot AI
-- Work process and contact form
+## Projects
+- [FeeFlow Pro](https://shahzaibarshad8688-art.github.io/FeeFlowPro/): school fee management system
+- [Admire Academy of Science, Muzaffargarh](https://shahzaibarshad8688-art.github.io/ADMIRE-ACADEMY-OF-SCIENCE-MUZAFFARGARH-/): academy website and fee management
+- [Remove BG (ClearCut)](https://shahzaibarshad8688-art.github.io/Remove-BG/): free AI background remover, compressor and upscaler
+- [LinkedIn Viral Studio](https://shahzaibarshad8688-art.github.io/LinkedIn-viral-studio/): LinkedIn post generator
+- [CVPilot AI](https://shahzaibarshad8688-art.github.io/CVPilot-Ai/): CV builder with ATS-friendly templates
 
-## Tech
+## Contact
+- Email: shahzaibarshad8688@gmail.com
+- LinkedIn: https://www.linkedin.com/in/shahzaib-khagga
+- GitHub: https://github.com/shahzaibarshad8688-art
+- X: https://x.com/Khagga5656
 
-HTML, CSS, JavaScript — hosted on GitHub Pages.
+Built with HTML, CSS, JavaScript, Firebase and Google Gemini (SK Agent AI assistant).
