@@ -1,8 +1,8 @@
-# Shahzaib Arshad Khagga: Full-Stack Web Developer & AI Specialist
+# Shahzaib Arshad Khagga: Full-Stack Web Developer & AI Specialist (Muzaffargarh, Pakistan)
 
 **Live portfolio: https://shahzaibarshad8688-art.github.io/Shahzaib-Arshad-Khagga/**
 
-Personal portfolio of **Shahzaib Arshad Khagga** (Shahzaib Khagga), a software engineer, full-stack web developer and AI specialist who builds modern websites, web applications and AI-powered tools.
+Personal portfolio of **Shahzaib Arshad Khagga** (Shahzaib Khagga), a software engineer, full-stack web developer and AI specialist based in **Muzaffargarh, Punjab, Pakistan**, who builds modern websites, web applications and AI-powered tools.
 
 ## Services
 - Full-stack web development and custom websites
