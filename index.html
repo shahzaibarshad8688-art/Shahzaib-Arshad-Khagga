@@ -372,6 +372,24 @@ html.intro{overflow:hidden}html.intro .hl{animation-play-state:paused}
 .faq summary::after{content:"+";position:absolute;right:0;top:50%;translate:0 -50%;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--b);transition:rotate .3s}
 .faq details[open] summary::after{rotate:45deg}
 .faq details p{color:var(--mut);padding:0 0 18px;font-size:15px}
+/* ===== Footer ===== */
+footer.ft{background:#05060b;color:#c9cde0;border-top:1px solid rgba(255,255,255,.08);padding:52px 0 30px;text-align:left;font-size:15px;position:relative;z-index:1}
+.ft-top{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.08)}
+.ft-brand{display:flex;align-items:center;gap:14px}
+.ft-brand b{display:block;font:700 18px Sora,sans-serif;color:#fff;letter-spacing:-.01em}
+.ft-brand small{display:block;color:#8f95ad;font-size:13px;margin-top:2px}
+.ft-nav{display:flex;flex-wrap:wrap;gap:6px 26px}
+.ft-nav a{color:#d6d9ea;font-weight:500;position:relative;transition:color .2s}
+.ft-nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:linear-gradient(90deg,var(--a),var(--b));transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.ft-nav a:hover{color:#fff}.ft-nav a:hover::after{transform:scaleX(1)}
+.ft-bot{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:24px}
+.ft-bot p{color:#8f95ad;font-size:14px}
+footer.ft .soc{margin:0;gap:10px;justify-content:flex-end}
+footer.ft .soc a{width:40px;height:40px;border-radius:12px;color:#d6d9ea;border-color:rgba(255,255,255,.1);background:rgba(255,255,255,.04)}
+footer.ft .soc svg{width:18px;height:18px}
+footer.ft .soc a::after{background:#000}
+@media(max-width:1240px){footer.ft{padding-bottom:92px}}
+@media(max-width:820px){footer.ft{padding:40px 0 96px}.ft-top{flex-direction:column;align-items:flex-start}.ft-nav{gap:10px 20px}.ft-bot{flex-direction:column-reverse;align-items:flex-start}footer.ft .soc{justify-content:flex-start}}
 /* ===== Reveal system: each section has a motion personality ===== */
 [data-r]{opacity:0;transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s,clip-path .9s;transition-delay:calc(var(--i,0)*90ms)}
 [data-r=up]{transform:translateY(34px)}
@@ -479,12 +497,10 @@ html.intro{overflow:hidden}html.intro .hl{animation-play-state:paused}
 </div></div></section>
 </main>
 
-<footer><div class="wrap">
-<strong>SHAHZAIB ARSHAD KHAGGA</strong>Software Engineer | Full-Stack Web Developer &amp; AI Specialist
-<p style="margin-top:14px"><a href="mailto:shahzaibarshad8688@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/shahzaib-khagga" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/shahzaibarshad8688-art" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://wa.me/qr/5TU7UNUIQ3RLK1" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
-<p style="margin-top:10px">Created &amp; Built by SHAHZAIB ARSHAD KHAGGA</p>
-<p>&copy; <span id="yr">2026</span> Shahzaib Arshad Khagga. All rights reserved.</p>
-</div></footer>
+<footer class="ft"><div class="wrap"><div class="ft-top"><a class="ft-brand" href="#home" aria-label="Shahzaib Arshad Khagga, back to top"><svg viewBox="0 0 44 44" width="42" height="42" aria-hidden="true"><rect x="1.5" y="1.5" width="41" height="41" rx="12" fill="rgba(124,108,255,.1)" stroke="url(#lg)" stroke-width="2"/><text x="22" y="29.5" text-anchor="middle" font-family="Sora,Arial,sans-serif" font-weight="800" font-size="19" letter-spacing="-1" fill="url(#lg)">SK</text></svg><span><b>Shahzaib Arshad Khagga</b><small>Full-Stack Web Developer &amp; AI Specialist</small></span></a><div class="ft-nav" role="navigation" aria-label="Footer"><a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#hire" role="button" aria-haspopup="dialog">Hire Me</a></div></div><div class="ft-bot"><p>&copy; <span id="yr">2026</span> Shahzaib Arshad Khagga · Muzaffargarh, Pakistan. All rights reserved.</p><div class="soc"><a data-t="Email" href="mailto:shahzaibarshad8688@gmail.com" aria-label="Email Shahzaib"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg></a>
+<a data-t="LinkedIn" href="https://www.linkedin.com/in/shahzaib-khagga" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg></a>
+<a data-t="GitHub" href="https://github.com/shahzaibarshad8688-art" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.2.8-.6v-2c-3.200.7-3.900-1.400-3.900-1.400-.5-1.300-1.300-1.700-1.300-1.700-1-.7.1-.7.1-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.800 1.300 3.400 1 .1-.8.4-1.300.8-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 12 .5z"/></svg></a>
+<a data-t="WhatsApp" href="https://wa.me/qr/5TU7UNUIQ3RLK1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.800 14.200c-.2.700-1.400 1.300-1.900 1.300-.5.100-1.100.100-1.800-.1-.4-.1-.9-.3-1.600-.6-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.300 0 .5l-.3.400-.4.400c-.1.200-.3.300-.1.600.2.300.7 1.200 1.500 1.900 1 .9 1.900 1.200 2.200 1.300.3.100.4.100.6-.1l.8-1c.2-.2.400-.2.600-.1l1.900.9c.3.100.4.200.5.300.1.200.1.800-.1 1.500z"/></svg></a><a data-t="X" href="https://x.com/Khagga5656" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a></div></div></div></footer>
 
 <dialog id="hireDlg" class="dlg" aria-labelledby="hireTitle"><div class="dbox">
 <button class="x" type="button" aria-label="Close contact form" data-close>✕</button>
