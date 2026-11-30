@@ -372,6 +372,31 @@ html.intro{overflow:hidden}html.intro .hl{animation-play-state:paused}
 .faq summary::after{content:"+";position:absolute;right:0;top:50%;translate:0 -50%;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--b);transition:rotate .3s}
 .faq details[open] summary::after{rotate:45deg}
 .faq details p{color:var(--mut);padding:0 0 18px;font-size:15px}
+/* ===== Contact banner ===== */
+.cbn{position:relative;overflow:hidden;display:grid;grid-template-columns:1.25fr .9fr;gap:44px;align-items:center;padding:64px 58px;border-radius:32px;color:#eef0fa;border:1px solid rgba(255,255,255,.08);
+ background:radial-gradient(700px circle at 0% 0%,#2c2378,transparent 60%),radial-gradient(520px circle at 100% 100%,rgba(34,211,238,.26),transparent 60%),linear-gradient(135deg,#17123f,#0b0a1f 58%,#071923);box-shadow:0 40px 90px -40px rgba(124,108,255,.65)}
+.cbn>*{position:relative}
+.cbn .orbg{position:absolute;right:-90px;bottom:-140px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,.3),transparent 65%);pointer-events:none;animation:float 8s ease-in-out infinite}
+.cbn .ey{display:inline-flex;align-items:center;gap:12px;font:600 13px ui-monospace,Consolas,monospace;letter-spacing:.2em;color:#a99cff;margin-bottom:18px}
+.cbn .ey::before{content:"";width:22px;height:2px;background:linear-gradient(90deg,#7c6cff,#22d3ee)}
+.cbn h2{font-size:clamp(32px,4.6vw,56px);color:#fff;margin-bottom:14px;letter-spacing:-.03em}
+main .cbn h2::after{display:none}
+.cbn .ur{font:600 clamp(22px,2.6vw,28px)/1.6 "Jameel Noori Nastaleeq","Noto Nastaliq Urdu","Segoe UI",serif;color:#d9dbff;margin-bottom:14px;text-align:left}
+.cbn .cp{color:#b9bdd6;max-width:500px;margin-bottom:28px;font-size:17px}
+.cbn .cta{gap:12px}
+.cbn .btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cbn .btn .ar{transition:transform .3s}.cbn .btn:hover .ar{transform:translateX(4px)}
+.btn.wa{background:#22c55e;color:#03210f;border-color:transparent;box-shadow:0 12px 30px -10px rgba(34,197,94,.8)}
+.btn.gh{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.16)}
+.cinfo{display:grid;gap:20px;padding:28px;border-radius:22px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.045);backdrop-filter:blur(8px)}
+.cinfo>*{display:flex;gap:14px;align-items:flex-start;color:#eceef8;font-weight:500;overflow-wrap:anywhere}
+.cinfo a span{text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.3);transition:text-decoration-color .25s}
+.cinfo a:hover span{text-decoration-color:#22d3ee}
+.cinfo small{display:block;color:#9aa0b8;font-weight:400;font-size:13px}
+.cinfo svg{width:21px;height:21px;flex:none;margin-top:2px;fill:none;stroke:#a99cff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cbn-note{text-align:center;color:var(--mut);font-size:15px;margin-top:24px}
+.cbn-note button{background:none;border:0;padding:0;color:var(--a);font:600 15px Inter,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:860px){.cbn{grid-template-columns:1fr;padding:42px 24px;gap:30px;border-radius:26px}.cbn .cta .btn{flex:1 1 auto;justify-content:center}}
 /* ===== Reveal system: each section has a motion personality ===== */
 [data-r]{opacity:0;transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s,clip-path .9s;transition-delay:calc(var(--i,0)*90ms)}
 [data-r=up]{transform:translateY(34px)}
@@ -472,11 +497,7 @@ html.intro{overflow:hidden}html.intro .hl{animation-play-state:paused}
 
 <section id="faq"><div class="wrap"><span class="tag">FAQ</span><h2 data-r="clip">Questions clients ask</h2><p class="sub" data-r="up">Quick answers about working with Shahzaib Arshad Khagga.</p><div class="faq"><details data-r="up" style="--i:0"><summary>Who is Shahzaib Arshad Khagga?</summary><p>Shahzaib Arshad Khagga (also known as Shahzaib Khagga) is a software engineer, full-stack web developer and AI specialist. He builds modern websites, web applications and AI-powered tools, and has completed 50+ projects.</p></details><details data-r="up" style="--i:1"><summary>What services does Shahzaib Arshad Khagga offer?</summary><p>Full-stack web development, custom websites, AI integration and automation, prompt engineering, UI/UX and graphic design, and SEO optimization, from a single landing page to a complete web application.</p></details><details data-r="up" style="--i:2"><summary>Which technologies does he work with?</summary><p>HTML, CSS and JavaScript for fast, responsive front ends; Firebase for databases, hosting and authentication; and AI models such as Google Gemini for chatbots, automation and AI-powered features.</p></details><details data-r="up" style="--i:3"><summary>Can he build AI-powered tools and chatbots?</summary><p>Yes. His AI work includes Remove BG (an in-browser AI background remover), CVPilot AI, LinkedIn Viral Studio and SK Agent, the AI assistant on this website.</p></details><details data-r="up" style="--i:4"><summary>Is Shahzaib available for freelance projects?</summary><p>Yes, he is open to freelance and project work. Use the Hire Me form on this page, message him on WhatsApp, or email shahzaibarshad8688@gmail.com.</p></details><details data-r="up" style="--i:5"><summary>How does a project with him work?</summary><p>Every project follows six steps: discover the goals, plan the scope and technology, design the interface, develop clean code, test on devices and browsers, then launch and hand over.</p></details><details data-r="up" style="--i:6"><summary>Where is Shahzaib Arshad Khagga based?</summary><p>He is based in Muzaffargarh, Punjab, Pakistan, and works with clients in Muzaffargarh, across Pakistan and worldwide, remotely.</p></details></div></div></section>
 
-<section id="contact"><div class="wrap"><div class="final" data-r="scale">
-<h2>Have a project in mind? Let's build something remarkable.</h2>
-<p class="sub" style="margin:0 auto">Message me on WhatsApp or connect on LinkedIn, GitHub or X.</p>
-<div class="cta"><a class="btn p mag" href="https://wa.me/qr/5TU7UNUIQ3RLK1" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn mag" href="https://www.linkedin.com/in/shahzaib-khagga" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn mag" href="https://github.com/shahzaibarshad8688-art" target="_blank" rel="noopener noreferrer">GitHub</a><a class="btn mag" href="mailto:shahzaibarshad8688@gmail.com">Email</a></div>
-</div></div></section>
+<section id="contact"><div class="wrap"><div class="cbn" data-r="scale"><i class="orbg" aria-hidden="true"></i><div class="cl"><span class="ey">LET'S WORK TOGETHER</span><h2>Ready to build something remarkable?</h2><p class="ur" lang="ur" dir="rtl">آئیے مل کر کچھ شاندار بنائیں</p><p class="cp">Tell me about your website, web app or AI idea. I reply quickly on WhatsApp and email, usually the same day.</p><div class="cta"><a class="btn p mag" href="#hire" role="button" aria-haspopup="dialog">Hire me <svg viewBox="0 0 24 24" aria-hidden="true" class="ar"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn wa mag" href="https://wa.me/qr/5TU7UNUIQ3RLK1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg>WhatsApp me</a><a class="btn gh mag" href="mailto:shahzaibarshad8688@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg>Email</a></div></div><div class="cinfo"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Based in Muzaffargarh, Punjab, Pakistan<br><small>Working with clients worldwide, remotely</small></span></div><a href="mailto:shahzaibarshad8688@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg><span>shahzaibarshad8688@gmail.com</span></a><a href="https://wa.me/qr/5TU7UNUIQ3RLK1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg><span>Chat on WhatsApp</span></a><a href="https://www.linkedin.com/in/shahzaib-khagga" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v6M8 7.5v.01M12 16v-3.5a2 2 0 0 1 4 0V16M12 10v6"/></svg><span>linkedin.com/in/shahzaib-khagga</span></a></div></div><p class="cbn-note">Have a quick question? <button type="button" id="askSk">Ask SK Agent, my AI assistant</button></p></div></section>
 </main>
 
 <footer><div class="wrap">
@@ -759,6 +780,7 @@ ski.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposi
 ski.addEventListener('input',()=>{ski.style.height='';ski.style.height=Math.min(120,ski.scrollHeight)+'px'});
 ['Who is Shahzaib?','Services','Projects','Hire Shahzaib','Explain AI simply'].forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>ask(t);skp.appendChild(b)});
 cmds.push(['Chat with SK Agent','✦',()=>chatOpen()]);
+$('#askSk').addEventListener('click',chatOpen);
 setTimeout(()=>{if(!skc.classList.contains('open')&&!sessionStorage.getItem('sktip')){tip.classList.add('on');try{sessionStorage.setItem('sktip','1')}catch(e){}setTimeout(()=>tip.classList.remove('on'),6000)}},5000);
 
 /* ---- Hero role typewriter ---- */
