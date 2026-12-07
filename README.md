@@ -11,6 +11,7 @@ Personal portfolio of **Shahzaib Arshad Khagga** (Shahzaib Khagga), a software e
 - SEO optimization
 
 ## Projects
+- [Shahzaib Downloader](https://shahzaibarshad8688-art.github.io/YouTube-Video-Downloader-BY-Shahzaib/): free online video downloader (YouTube, TikTok, Instagram, Facebook, X)
 - [FeeFlow Pro](https://shahzaibarshad8688-art.github.io/FeeFlowPro/): school fee management system
 - [Admire Academy of Science, Muzaffargarh](https://shahzaibarshad8688-art.github.io/ADMIRE-ACADEMY-OF-SCIENCE-MUZAFFARGARH-/): academy website and fee management
 - [Remove BG (ClearCut)](https://shahzaibarshad8688-art.github.io/Remove-BG/): free AI background remover, compressor and upscaler
