@@ -424,6 +424,16 @@ main h2 .w:last-of-type>span{background:linear-gradient(90deg,var(--a),var(--b))
 .ships .st{font:600 14px Inter,sans-serif;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ships .sl{color:var(--mut);font-size:12px;transition:color .2s}.ships li a:hover .sl{color:var(--a)}
 .ships footer{display:flex;align-items:center;gap:8px;margin-top:10px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--mut)}
+/* ===== v4 extra motion: photo halo, staggered stack, footer light line, shimmer headings ===== */
+.frame::after{content:"";position:absolute;inset:-18px;border-radius:36px;z-index:-2;background:conic-gradient(from var(--ang),transparent 0 70%,var(--b),var(--a),transparent 92%);filter:blur(18px);opacity:.55;animation:ang 9s linear infinite;pointer-events:none}
+.stk li{animation:fin .7s cubic-bezier(.2,.7,.2,1) both}
+.stk li:nth-child(1){animation-delay:.05s}.stk li:nth-child(2){animation-delay:.12s}.stk li:nth-child(3){animation-delay:.19s}.stk li:nth-child(4){animation-delay:.26s}
+.stk li:nth-child(5){animation-delay:.33s}.stk li:nth-child(6){animation-delay:.4s}.stk li:nth-child(7){animation-delay:.47s}.stk li:nth-child(8){animation-delay:.54s}.stk li:nth-child(9){animation-delay:.61s}.stk li:nth-child(10){animation-delay:.68s}.stk li:nth-child(11){animation-delay:.75s}
+footer.ft::before{content:"";position:absolute;left:0;right:0;top:-1px;height:2px;background:linear-gradient(90deg,transparent,var(--a),var(--b),transparent);background-size:200% 100%;animation:shim 6s linear infinite;opacity:.8}
+main h2 .w>span{background-image:none}
+.card:hover h3{background:linear-gradient(90deg,var(--tx) 0%,var(--b) 50%,var(--tx) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 2.4s linear infinite}
+.ico{box-shadow:0 0 0 0 rgba(124,108,255,0);transition:box-shadow .4s}
+.card:hover .ico{box-shadow:0 0 26px -4px var(--a)}
 /* ===== Reveal system: each section has a motion personality ===== */
 [data-r]{opacity:0;transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s,clip-path .9s;transition-delay:calc(var(--i,0)*90ms)}
 [data-r=up]{transform:translateY(34px)}
