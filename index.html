@@ -194,7 +194,9 @@ html.tt *{transition:background-color .35s ease,color .35s ease,border-color .35
 [data-theme="light"] .banner{color:#b3263f}
 @media(max-width:820px){[data-theme="light"] .links{background:rgba(244,246,251,.98)}}
 /* ===== Robot: photo reveal + scroll guide ===== */
-.frame{touch-action:pan-y}.frame .in{--rr:92px}
+@property --rr{syntax:"<length>";inherits:true;initial-value:0px}
+.frame{touch-action:pan-y}.frame .in{--rr:0px;transition:--rr .7s cubic-bezier(.2,.8,.2,1)}
+.frame .in.act{--rr:140px}
 .robo{position:absolute;inset:0;opacity:0;transition:opacity .25s;pointer-events:none;-webkit-mask-image:radial-gradient(circle var(--rr) at var(--rx,-300px) var(--ry,-300px),#000 62%,transparent 100%);mask-image:radial-gradient(circle var(--rr) at var(--rx,-300px) var(--ry,-300px),#000 62%,transparent 100%)}
 .robo svg{width:100%;height:100%;display:block}
 .in.act .robo,.in.act .scan{opacity:1}
@@ -208,7 +210,7 @@ html.tt *{transition:background-color .35s ease,color .35s ease,border-color .35
 @keyframes wv{50%{rotate:-30deg}}
 #bot .bubble{position:absolute;left:50%;bottom:100%;margin-bottom:4px;white-space:nowrap;padding:5px 12px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);color:var(--tx);font:600 12px Sora,sans-serif;opacity:0;transform:translate(-50%,6px);transition:opacity .35s,transform .35s}
 #bot .bubble.on{opacity:1;transform:translate(-50%,0)}
-@media(max-width:820px){.frame .in{--rr:72px}#bot{width:58px}.portrait{margin-top:8px}#bot .bubble{font-size:11px;padding:4px 9px}}
+@media(max-width:820px){.frame .in.act{--rr:110px}#bot{width:58px}.portrait{margin-top:8px}#bot .bubble{font-size:11px;padding:4px 9px}}
 /* ===== Extra background + motion detail ===== */
 .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .5s;filter:saturate(.9)}
 .thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(7,8,13,.75));pointer-events:none}
