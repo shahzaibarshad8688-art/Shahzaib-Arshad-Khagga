@@ -9,6 +9,7 @@ Personal portfolio of **Shahzaib Arshad Khagga** (Shahzaib Khagga), a software e
 - AI integration, automation, chatbots and prompt engineering
 - UI/UX and graphic design
 - SEO optimization
+- AI UGC ads (creator-style video ads)
 
 ## Projects
 - [Shahzaib Downloader](https://shahzaibarshad8688-art.github.io/YouTube-Video-Downloader-BY-Shahzaib/): free online video downloader (YouTube, TikTok, Instagram, Facebook, X)
